@@ -29,6 +29,12 @@ This circuit diagram shows how to connected our LED light, Bluetooth Sensor, and
 
 <a href="http://tinypic.com?ref=20gkwah" target="_blank"><img src="http://i63.tinypic.com/20gkwah.png" border="0" alt="Image and video hosting by TinyPic"></a>
 This is the MIT for our LED Light turn on and off switch.
+
+<a href="http://tinypic.com?ref=2rne7gi" target="_blank"><img src="http://i65.tinypic.com/2rne7gi.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=315xyed" target="_blank"><img src="http://i65.tinypic.com/315xyed.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=qn06lh" target="_blank"><img src="http://i65.tinypic.com/qn06lh.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+This is our MIT App Inventor for our ICP 9, displaying the temperature we get from our sensor to the user mobile device application.
+
 ### Parameter
 In our in class project (ICP 9) we had to include parameter of MIT App inventor which allow us to get data from Arduino. Mobile device application which allow us to display the temperature data and alert box to the user. Lastly we had to include a Bluetooth connection sensor. The combination of MIT App Inventor and the mobile device application which are used retrieve data from Arduino which is used to display the temperature to user in a real time visualization. The other parameter we had to include were the LED light and Barometer Sensor.
 
