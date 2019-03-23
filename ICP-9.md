@@ -22,6 +22,11 @@ We made sure the in class demo of turning on and off an LED light was completely
 
 ### Circuit Diagram
 
+<a href="http://tinypic.com?ref=24o7zab" target="_blank"><img src="http://i68.tinypic.com/24o7zab.png" border="0" alt="Image and video hosting by TinyPic"></a>
+This circuit diagram shows how to connected our LED light, Bluetooth Sensor, and Arduino to the power sources.
+<a href="http://tinypic.com?ref=21cywdz" target="_blank"><img src="http://i63.tinypic.com/21cywdz.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=6r09aw" target="_blank"><img src="http://i67.tinypic.com/6r09aw.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
 ### Parameter
 In our in class project (ICP 9) we had to include parameter of MIT App inventor which allow us to get data from Arduino. Mobile device application which allow us to display the temperature data and alert box to the user. Lastly we had to include a Bluetooth connection sensor. The combination of MIT App Inventor and the mobile device application which are used retrieve data from Arduino which is used to display the temperature to user in a real time visualization. The other parameter we had to include were the LED light and Barometer Sensor.
 
