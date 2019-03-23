@@ -11,3 +11,7 @@ The approach that we used to complete this in class project (ICP 9), we first ha
 ### Workflow
 We made sure the in class demo of turning on and off an LED light was completely working before we started integrating our in class project (ICP 9). We first started with putting the hardware component which were the LED light together by connecting the Arudino to a power source than connecting our LED light. We then configured both the Arduino code to activate the LED light and MIT App Inventor flow chart so that we can transmit data from our mobile device application to turn on/off the LED light. When we completed our LED light, we began to integrate our Barometer Sensor into the Arduino and we code in Arduino to activate the Barometer Sensor to display the temperature data. We than send the display data to MIT App Inventor so that we can display it on a mobile device application and display an alert if temperature goes too high. 
  
+### Circuit Diagram
+
+### Parameter
+In our in class project (ICP 9) we had to include parameter of MIT App inventor which allow us to get data from Arduino. Mobile device application which allow us to display the temperature data and alert box to the user. Lastly we had to include a Bluetooth connection sensor. The combination of MIT App Inventor and the mobile device application which are used retrieve data from Arduino which is used to display the temperature to user in a real time visualization. The other parameter we had to include were the LED light and Barometer Sensor.
